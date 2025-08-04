@@ -1,0 +1,235 @@
+body {
+    background-image: url(https://wallpapers.com/images/hd/star-wars-space-background-1920-x-1080-f1o3qr8zm0z4662c.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover; 
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    color: #C0C0C0 !important;
+    text-decoration: none !important;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    font-size: 30rem;
+    color: #BF8720;
+}
+
+.naves {
+    display:flex;
+    justify-content: space-around;
+    font-family: Arial, Helvetica, sans-serif;
+    align-items: center;
+}
+
+.logoNav {
+    width: 15rem;
+}
+
+.lista {
+    display: flex;
+    list-style: none;
+    width: 35rem;
+    justify-content: space-between;
+    font-size: 25px;
+}
+
+.falcon {
+    width: 3rem;
+    height: 3rem;
+}
+
+.lista2 {
+    display: flex;
+    justify-content: space-around;
+    background-image: linear-gradient(to right, rgb(19, 18, 18), rgb(34, 119, 231));
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+    width: 35rem;
+    height: 3rem;
+}
+
+
+.login {
+    display: flex;
+    list-style: none;
+    color: #BF8720;
+    width: 15em;
+    justify-content: space-between;
+    font-size: 25px;
+}
+
+.pasteis {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #2D2626;
+    box-shadow: rgba(240, 46, 170, 0.4) 5px 5px, rgba(240, 46, 170, 0.3) 10px 10px, rgba(240, 46, 170, 0.2) 15px 15px, rgba(240, 46, 170, 0.1) 20px 20px, rgba(240, 46, 170, 0.05) 25px 25px;
+    width: 40em;
+    align-items: center;
+    text-align: start;
+    padding-left: 20px;
+    font-size: 2rem;
+    color: #BF8720;
+}
+
+.caixa {
+    background-color: #2D2626;
+    border-radius: 20px;
+    color: red;
+    height: 2em;
+    width: 8em;
+}
+
+.caixa2 {
+    background-color: rgb(0, 119, 255);
+    border-radius: 20px;
+    color: #0ab812;
+    height: 2em;
+    width: 8em;
+}
+
+.logopag {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.juntas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.obivsvader {
+    width: 20rem;
+    margin-bottom: -3rem; 
+    z-index: 1;
+}
+
+.logocentro {
+    width: 50rem;
+    position: relative;
+    z-index: 0;
+}
+
+.navezinha {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 10rem;
+}
+
+.imagemcarro {
+    width: 30em;
+    height: 30em;
+    object-fit: cover;
+}
+
+.carousel-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navezinhaa {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10rem;
+}
+
+.caixinha {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #2D2626;
+    box-shadow: rgba(49, 46, 240, 0.4) 5px 5px, rgba(39, 50, 206, 0.3) 10px 10px, rgba(27, 29, 153, 0.2) 15px 15px, rgba(20, 35, 119, 0.1) 20px 20px, rgba(21, 15, 102, 0.05) 25px 25px;
+    flex-direction: column;
+}
+
+.para{
+    display: flex;
+    justify-content: center;
+    font-size: 2rem;
+    text-align: center;
+}
+
+
+.foto1,
+.foto2,
+.foto3,
+.foto4,
+.foto5,
+.foto6 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    color: #BF8720;
+    font-size: 2rem;
+    border-radius: 100%;
+}
+
+.lo {
+    border-radius: 100%;
+    width: 20rem;
+    height: 20rem;
+}
+
+.ma{
+    border-radius: 100%;
+    width: 20rem;
+    height: 20rem;
+}
+
+.da{
+    border-radius: 100%;
+    width: 20rem;
+    height: 20rem;
+}
+
+.ni{
+    border-radius: 100%;
+    width: 20rem;
+    height: 20rem;
+}
+
+.jo{
+    border-radius: 100%;
+    width: 20rem;
+    height: 20rem;
+}
+
+.he{
+    border-radius: 100%;
+    width: 20rem;
+    height: 20rem;
+}
+
+.rodape{
+    height: 20rem;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.listafinal {
+    display: flex;
+    list-style: none;
+    color: #BF8720;
+    width: 30rem;
+    flex-direction: column;
+    font-size: 20px;
+}
